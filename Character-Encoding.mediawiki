@@ -1,0 +1,3 @@
+* [http://www.w3.org/International/questions/qa-html-encoding-declarations]
+* [http://www.w3.org/International/questions/qa-what-is-encoding]
+* [http://www.w3.org/International/articles/definitions-characters]
