@@ -3,6 +3,8 @@
 
  CTRL+SHIFT+C
 
+While in any of the modes above, pressing ESC brings up the console.
+
 == Firefox ==
 
  Tools -> Web Developer
