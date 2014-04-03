@@ -6,5 +6,6 @@
 While in any of the modes above, pressing ESC brings up the console.
 
 == Firefox ==
+* [https://developer.mozilla.org/en-US/docs/Tools/Web_Console]
 
  Tools -> Web Developer
