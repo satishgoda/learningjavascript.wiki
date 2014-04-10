@@ -1,7 +1,6 @@
-
 # Online
 ## JavaScript 
-* [http://gitbookio.github.io/javascript]
+* http://gitbookio.github.io/javascript
 
 ## HTML
 * http://diveintohtml5.info
